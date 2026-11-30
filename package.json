@@ -1,0 +1,12 @@
+{
+  "name": "opencart-selenium",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test tests/store.test.cjs"
+  },
+  "devDependencies": {
+    "selenium-webdriver": "4.35.0"
+  }
+}
