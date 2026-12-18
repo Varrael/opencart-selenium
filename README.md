@@ -1,4 +1,4 @@
-# Итоговая работа по Selenium — магазин OpenCart
+# Итоговая работа по Selenium - магазин OpenCart
 
 Проект запускает OpenCart 4.0.2.3, MariaDB и phpMyAdmin. Двенадцать браузерных тестов проверяют стандартную английскую витрину с демонстрационными товарами. Для тестов используются JavaScript, Node.js и Selenium WebDriver.
 
